@@ -85,8 +85,8 @@ Podczas konfiguracji wystąpił problem z tagowaniem po stronie switcha, opisany
 
 ```mermaid
 flowchart RL
-    NET["Sieć nadrzędna (prywatna)"] ---|"WAN: bge0"| FW["OPNsense<br/>HP t730"]
-    FW ---|"port 8<br/>LAN: re0<br/>trunk (tagged 10, 20, 30)"| SW["TP-Link TL-SG108E<br/>"]
+    NET["Sieć nadrzędna (prywatna)"] ---|"WAN: re0"| FW["OPNsense<br/>HP t730"]
+    FW ---|"port 8<br/>LAN: bge0<br/>trunk (tagged 10, 20, 30)"| SW["TP-Link TL-SG108E<br/>"]
     SW ---|"port 7, VLAN 10"| MGMT["MGMT<br/>10.10.10.0/24"]
     SW ---|"port 6, VLAN 20"| USERS["USERS<br/>10.10.20.0/24"]
     SW ---|"port 5, VLAN 30"| SERVERS["SERVERS<br/>10.10.30.0/24"]
